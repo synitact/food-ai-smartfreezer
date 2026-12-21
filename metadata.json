@@ -1,0 +1,6 @@
+{
+  "name": "AI Yemek Planlayıcı",
+  "description": "Profil bilgilerinize ve dolapta kalan malzemelerinize uygun olarak kişiselleştirilmiş sağlıklı yemek programları ve makro-kalori dengesi üreten yapay zeka destekli diyet asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
